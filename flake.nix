@@ -21,7 +21,8 @@
         # インストーラ機能を有効化
         {
           installer.enable = true;
-          services.iwd.enable = true;
+          networking.iwd.enable = true;
+          networking.dhcpcd.enable = true;
           services.openssh = {
             enable = true;
             startOnBoot = false;
